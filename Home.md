@@ -5,6 +5,12 @@ short info, what will be covered in the topic
 
 ## .NET Core
 for back-end development, compared with .net, java, nodejs. to show advantages and weak points
+* Cross-Platform (run everywhere: windows, linux, etc.)
+* Side-by-side different .net core versions
+* Scalable
+* High Performance
+* Microservices
+* Docker support
 
 
 ## Angular
