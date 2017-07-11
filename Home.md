@@ -8,11 +8,19 @@ for back-end development, compared with .net, java, nodejs. to show advantages a
 
 
 ## Angular
-for presentation layer
+Features:
+* Simple Hosting - Just FTP! (Amazon S3), Reduced Costs.
+* Modularity
+* Easy Hosting (just FTP)
+* MVVM Design Pattern
+* Tooling
+* Animations
+* Super Fast!
+
 
 
 ## Ionic
-for mobile apps (ios, android,  wp)
+for mobile apps (ios, android, wp)
 
 
 ## Docker
